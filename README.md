@@ -1,4 +1,18 @@
-## Hi there 👋
+# Hi, I'm Lata 👋
+
+🎓 BCA Student
+
+💻 Currently Learning:
+- Python
+- Web Development
+- Git & GitHub
+
+🎯 Interests:
+- Technology
+- AI
+- Government Exam Preparation
+
+🌱 Learning something new every day!
 
 <!--
 **CodingwithLata/CodingwithLata** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
